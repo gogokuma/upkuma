@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question (Discussions)
+    url: https://github.com/gogokuma/upkuma/discussions
+    about: Questions and community discussion live in Discussions.
+  - name: Email support
+    url: mailto:support@upkuma.com
+    about: Private or account-related questions.

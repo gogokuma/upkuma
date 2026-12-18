@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 52 880 488" width="880" height="488" role="img" aria-label="Upkuma monitoring panel with a bear peeking over the top">
+<defs>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.14"/>
+    <stop offset="0.7" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="bear-clip"><rect width="200" height="134"/></clipPath>
+  <linearGradient id="bar-green" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3ddc97"/>
+    <stop offset="1" stop-color="#10b981"/>
+  </linearGradient>
+  <style>
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 1.8s cubic-bezier(0,0,.2,1) infinite; }
+    @keyframes ping { 0% { transform: scale(1); opacity: .55; } 80%, 100% { transform: scale(2.8); opacity: 0; } }
+    .bear-head { animation: peek 6s ease-in-out infinite; }
+    @keyframes peek { 0%, 52%, 100% { transform: translateY(22px); } 64%, 88% { transform: translateY(0); } }
+    .bear-eye { transform-box: fill-box; transform-origin: center; animation: blink 4.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.08); } }
+    .bear-pupil { animation: gaze 7s ease-in-out infinite; }
+    @keyframes gaze { 0%, 100% { transform: translate(0, 0); } 30% { transform: translate(-2.5px, .5px); } 65% { transform: translate(2.5px, .5px); } }
+    .bar { animation: bar-pulse 3s ease-in-out infinite; }
+    @keyframes bar-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+  </style>
+</defs>
+
+<ellipse cx="440" cy="150" rx="430" ry="130" fill="url(#glow)"/>
+
+<!-- Monitor panel -->
+<rect x="40" y="132" width="800" height="392" rx="18" fill="#101013" stroke="#26262b" stroke-width="1.5"/>
+<path d="M40 178 H840" stroke="#26262b" stroke-width="1"/>
+<circle cx="72" cy="155" r="6" fill="#3f3f46"/>
+<circle cx="96" cy="155" r="6" fill="#3f3f46"/>
+<circle cx="120" cy="155" r="6" fill="#3f3f46"/>
+<rect x="322" y="141" width="236" height="28" rx="7" fill="#1d1d21" stroke="#26262b"/>
+<text x="440" y="159" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa">app.upkuma.com/monitors</text>
+
+<circle class="ping" cx="76" cy="212" r="6" fill="#34d399"/>
+<circle cx="76" cy="212" r="6" fill="#34d399"/>
+<text x="94" y="218" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f4f4f5">99.99% All Systems Operational</text>
+<text x="804" y="218" text-anchor="end" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#71717a">Last 30 days · 3 Active Endpoints</text>
+<path d="M40 240 H840" stroke="#26262b" stroke-width="1"/>
+
+<circle cx="82" cy="273" r="5" fill="#34d399"/>
+<text x="98" y="278" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#f4f4f5">api.acme.io</text>
+<text x="804" y="278" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa">99.98% uptime · 34ms</text>
+<rect class="bar" style="animation-delay:0.0s" x="76.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.04s" x="87.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.08s" x="99.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.12s" x="111.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.16s" x="123.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.2s" x="135.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.24s" x="147.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.28s" x="159.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.32s" x="171.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.36s" x="183.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.4s" x="195.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.44s" x="207.4" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.48s" x="219.4" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.52s" x="231.3" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.56s" x="243.3" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.6s" x="255.2" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.64s" x="267.2" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.68s" x="279.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.72s" x="291.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.76s" x="303.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.8s" x="315.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.84s" x="326.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.88s" x="338.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.92s" x="350.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.96s" x="362.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.0s" x="374.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.04s" x="386.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.08s" x="398.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.12s" x="410.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.16s" x="422.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.2s" x="434.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.24s" x="446.4" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.28s" x="458.4" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.32s" x="470.3" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.36s" x="482.3" y="290" width="8" height="24" rx="2" fill="#fbbf24"/>
+<rect class="bar" style="animation-delay:1.4s" x="494.2" y="290" width="8" height="24" rx="2" fill="#fbbf24"/>
+<rect class="bar" style="animation-delay:1.44s" x="506.2" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.48s" x="518.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.52s" x="530.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.56s" x="542.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.6s" x="554.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.64s" x="565.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.68s" x="577.9" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.72s" x="589.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.76s" x="601.8" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.8s" x="613.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.84s" x="625.7" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.88s" x="637.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.92s" x="649.6" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.96s" x="661.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.0s" x="673.5" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.04s" x="685.4" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.08s" x="697.3" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.12s" x="709.3" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.16s" x="721.2" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.2s" x="733.2" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.24s" x="745.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.28s" x="757.1" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.32s" x="769.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.36s" x="781.0" y="290" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<circle cx="82" cy="343" r="5" fill="#34d399"/>
+<text x="98" y="348" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#f4f4f5">app.acme.io</text>
+<text x="804" y="348" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa">100.0% uptime · 28ms</text>
+<rect class="bar" style="animation-delay:0.4s" x="76.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.44s" x="87.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.48s" x="99.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.52s" x="111.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.56s" x="123.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.6s" x="135.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.64s" x="147.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.68s" x="159.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.72s" x="171.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.76s" x="183.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.8s" x="195.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.84s" x="207.4" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.88s" x="219.4" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.92s" x="231.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.96s" x="243.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.0s" x="255.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.04s" x="267.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.08s" x="279.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.12s" x="291.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.16s" x="303.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.2s" x="315.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.24s" x="326.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.28s" x="338.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.32s" x="350.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.36s" x="362.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.4s" x="374.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.44s" x="386.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.48s" x="398.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.52s" x="410.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.56s" x="422.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.6s" x="434.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.64s" x="446.4" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.68s" x="458.4" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.72s" x="470.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.76s" x="482.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.8s" x="494.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.84s" x="506.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.88s" x="518.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.92s" x="530.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.96s" x="542.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.0s" x="554.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.04s" x="565.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.08s" x="577.9" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.12s" x="589.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.16s" x="601.8" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.2s" x="613.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.24s" x="625.7" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.28s" x="637.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.32s" x="649.6" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.36s" x="661.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.4s" x="673.5" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.44s" x="685.4" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.48s" x="697.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.52s" x="709.3" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.56s" x="721.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.6s" x="733.2" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.64s" x="745.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.68s" x="757.1" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.72s" x="769.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.76s" x="781.0" y="360" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<circle cx="82" cy="413" r="5" fill="#34d399"/>
+<text x="98" y="418" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="500" fill="#f4f4f5">auth.acme.io</text>
+<text x="804" y="418" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#a1a1aa">99.99% uptime · 22ms</text>
+<rect class="bar" style="animation-delay:0.8s" x="76.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.84s" x="87.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.88s" x="99.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.92s" x="111.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:0.96s" x="123.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.0s" x="135.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.04s" x="147.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.08s" x="159.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.12s" x="171.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.16s" x="183.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.2s" x="195.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.24s" x="207.4" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.28s" x="219.4" y="430" width="8" height="24" rx="2" fill="#fbbf24"/>
+<rect class="bar" style="animation-delay:1.32s" x="231.3" y="430" width="8" height="24" rx="2" fill="#fbbf24"/>
+<rect class="bar" style="animation-delay:1.36s" x="243.3" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.4s" x="255.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.44s" x="267.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.48s" x="279.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.52s" x="291.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.56s" x="303.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.6s" x="315.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.64s" x="326.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.68s" x="338.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.72s" x="350.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.76s" x="362.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.8s" x="374.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.84s" x="386.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.88s" x="398.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.92s" x="410.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:1.96s" x="422.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.0s" x="434.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.04s" x="446.4" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.08s" x="458.4" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.12s" x="470.3" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.16s" x="482.3" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.2s" x="494.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.24s" x="506.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.28s" x="518.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.32s" x="530.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.36s" x="542.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.4s" x="554.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.44s" x="565.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.48s" x="577.9" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.52s" x="589.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.56s" x="601.8" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.6s" x="613.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.64s" x="625.7" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.68s" x="637.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.72s" x="649.6" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.76s" x="661.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.8s" x="673.5" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.84s" x="685.4" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.88s" x="697.3" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.92s" x="709.3" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:2.96s" x="721.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:3.0s" x="733.2" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:3.04s" x="745.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:3.08s" x="757.1" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:3.12s" x="769.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+<rect class="bar" style="animation-delay:3.16s" x="781.0" y="430" width="8" height="24" rx="2" fill="url(#bar-green)"/>
+
+<path d="M40 462 H840" stroke="#26262b" stroke-width="1"/>
+<text x="76" y="493" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#71717a">Multi-region consensus · Private Agents · Status pages</text>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#71717a">
+  <rect x="536" y="483" width="10" height="10" rx="2.5" fill="#34d399"/>
+  <text x="552" y="493">Operational</text>
+  <rect x="646" y="483" width="10" height="10" rx="2.5" fill="#fbbf24"/>
+  <text x="662" y="493">Degraded</text>
+  <rect x="740" y="483" width="10" height="10" rx="2.5" fill="#fb7185"/>
+  <text x="756" y="493">Outage</text>
+</g>
+
+<!-- Bear peeking over the panel top edge (paths from production landing hero-bear) -->
+<g transform="translate(705 68) scale(0.475)">
+  <g clip-path="url(#bear-clip)">
+    <g class="bear-head">
+      <path fill="#18181b" stroke="#5f8f74" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke" d="M39 134C37 109 33 77 40 47C26 42 19 31 24 21C28 11 36 9 42 14C48 19 50 29 51 39C70 33 98 29 127 21C136 19 143 17 148 15C152 5 162 -2 169 2C174 5 177 13 175 19C173 25 166 27 161 29C174 52 177 83 181 105L186 150H41Z"/>
+      <path fill="#f4f4f5" d="M35 22C39 18 44 25 45 34C46 40 39 36 35 32C32 28 32 24 35 22ZM155 17C158 10 164 6 166 11C169 16 163 20 157 22C154 23 153 21 155 17Z"/>
+      <g class="bear-eye">
+        <path fill="#f4f4f5" d="M81 67C90 65 97 71 98 81C99 91 92 98 83 98C74 98 68 93 68 84C67 75 73 68 81 67Z"/>
+        <circle class="bear-pupil" cx="85" cy="86" r="4.3" fill="#18181b"/>
+      </g>
+      <g class="bear-eye">
+        <path fill="#f4f4f5" d="M133 54C141 51 150 57 153 64C157 74 151 83 142 85C132 88 124 82 123 74C121 65 125 57 133 54Z"/>
+        <circle class="bear-pupil" cx="136" cy="75" r="4.3" fill="#18181b"/>
+      </g>
+      <path fill="#f4f4f5" transform="translate(0 -7)" d="M102 90C109 84 118 83 125 90C132 98 138 109 138 118C137 129 130 134 119 134C108 134 97 128 96 117C95 107 97 89 102 90Z"/>
+      <path fill="#18181b" d="M105 85C110 82 121 80 124 85C127 89 122 99 117 102C112 104 103 95 103 90C102 88 103 86 105 85Z"/>
+      <path fill="none" stroke="#18181b" stroke-width="2" stroke-linecap="round" d="M116 101C120 106 119 113 124 118M116 122C121 120 126 118 130 115"/>
+    </g>
+  </g>
+  <g fill="#18181b" stroke="#71717a" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke">
+    <path d="M54 133C55 139 51 148 46 147C43 147 41 145 40 144C38 150 32 150 28 145C26 150 20 148 16 144C10 139 7 132 10 127C13 120 21 116 30 116C42 114 52 122 54 133Z"/>
+    <path d="M146 133C148 124 155 117 165 115C176 113 185 117 191 123C197 129 193 140 187 144C183 148 178 148 175 144C172 150 164 149 161 145C154 151 147 145 146 138Z"/>
+  </g>
+</g>
+</svg>
